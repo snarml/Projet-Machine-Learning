@@ -1,0 +1,25 @@
+# Données (trop volumineuses pour Git) : python tools/download_data.py
+data/raw/*.csv
+data/processed/*
+!data/processed/.gitkeep
+!data/raw/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Modèles volumineux
+models/*.joblib
+!models/.gitkeep
+
+# Divers
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# Journaux
+*_log.txt

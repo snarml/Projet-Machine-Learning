@@ -1,0 +1,41 @@
+{
+  "binary_model": "Random Forest",
+  "binary_threshold": 0.6275648116516616,
+  "threshold_policy": "budget 5 % FPR (validation)",
+  "cost_threshold": 0.18871926545716788,
+  "binary_test_metrics": {
+    "accuracy": 0.906694845260652,
+    "precision": 0.8747611084567606,
+    "recall (détection)": 0.9693152739786465,
+    "F1": 0.9196140806161316,
+    "FPR (fausses alertes)": 0.17002702702702702,
+    "FN (attaques manquées)": 1391.0,
+    "FP": 6291.0,
+    "AUC ROC": 0.9845260266001465,
+    "AUC PR": 0.9883518895420366,
+    "ms/flux": 0.002933262052778333
+  },
+  "multiclass_model": "Random Forest",
+  "multiclass_test_f1_macro": 0.4970291921001129,
+  "cost_FN": 10,
+  "cost_FP": 1,
+  "hyperparameters": {
+    "logreg": {
+      "clf__C": 100
+    },
+    "knn": {
+      "clf__n_neighbors": 11,
+      "clf__weights": "distance"
+    },
+    "svm": {
+      "clf__C": 100,
+      "clf__gamma": "scale",
+      "clf__kernel": "rbf"
+    },
+    "rf": {
+      "clf__max_depth": 20,
+      "clf__min_samples_leaf": 1
+    }
+  },
+  "block_threshold": 0.9309841717965553
+}

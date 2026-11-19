@@ -1,0 +1,402 @@
+{
+  "regression": {
+    "Régression linéaire": {
+      "MAE (log)": 0.3868245302798401,
+      "RMSE (log)": 0.5499610703146957,
+      "R²": 0.9630839916330729,
+      "AUC du résidu (test)": 0.6889841219495327
+    },
+    "Ridge": {
+      "MAE (log)": 0.3868028263432108,
+      "RMSE (log)": 0.5500472713591804,
+      "R²": 0.9630724182761918,
+      "AUC du résidu (test)": 0.6841997568688427
+    },
+    "KNN régression": {
+      "MAE (log)": 0.11604688861223017,
+      "RMSE (log)": 0.32067937546008357,
+      "R²": 0.9874485789988853,
+      "AUC du résidu (test)": 0.6662354789051825
+    },
+    "Random Forest régression": {
+      "MAE (log)": 0.016887965062882065,
+      "RMSE (log)": 0.12030004524751996,
+      "R²": 0.9982336269900229,
+      "AUC du résidu (test)": 0.35994091817485885
+    }
+  },
+  "clustering": {
+    "k": 9,
+    "sil_k": 0.39783083422334964,
+    "segments": [
+      {
+        "cluster": 0,
+        "taille": 22447,
+        "profil": "tcp/none/fin",
+        "dominante": "Fuzzers",
+        "pct": "73 %",
+        "dur": 0.828953,
+        "sbytes": 822.0,
+        "dbytes": 354.0,
+        "rate": 23.146731,
+        "sttl": 254.0
+      },
+      {
+        "cluster": 1,
+        "taille": 2594,
+        "profil": "udp/dns/int",
+        "dominante": "Generic",
+        "pct": "97 %",
+        "dur": 7e-06,
+        "sbytes": 114.0,
+        "dbytes": 0.0,
+        "rate": 142857.1409,
+        "sttl": 254.0
+      },
+      {
+        "cluster": 2,
+        "taille": 1467,
+        "profil": "tcp/ftp/fin",
+        "dominante": "Normal",
+        "pct": "48 %",
+        "dur": 1.290774,
+        "sbytes": 1366.0,
+        "dbytes": 1734.0,
+        "rate": 36.491953,
+        "sttl": 62.0
+      },
+      {
+        "cluster": 3,
+        "taille": 18963,
+        "profil": "tcp/none/fin",
+        "dominante": "Normal",
+        "pct": "2 %",
+        "dur": 0.042007,
+        "sbytes": 3598.0,
+        "dbytes": 13500.0,
+        "rate": 1886.792503,
+        "sttl": 31.0
+      },
+      {
+        "cluster": 4,
+        "taille": 8873,
+        "profil": "udp/dns/con",
+        "dominante": "Normal",
+        "pct": "3 %",
+        "dur": 0.001081,
+        "sbytes": 146.0,
+        "dbytes": 178.0,
+        "rate": 2835.538689,
+        "sttl": 31.0
+      },
+      {
+        "cluster": 5,
+        "taille": 8272,
+        "profil": "udp/none/int",
+        "dominante": "Fuzzers",
+        "pct": "75 %",
+        "dur": 8e-06,
+        "sbytes": 200.0,
+        "dbytes": 0.0,
+        "rate": 125000.0003,
+        "sttl": 254.0
+      },
+      {
+        "cluster": 6,
+        "taille": 12461,
+        "profil": "tcp/http/fin",
+        "dominante": "Exploits",
+        "pct": "71 %",
+        "dur": 0.755174,
+        "sbytes": 938.0,
+        "dbytes": 1416.0,
+        "rate": 29.959431,
+        "sttl": 62.0
+      },
+      {
+        "cluster": 7,
+        "taille": 437,
+        "profil": "arp/none/int",
+        "dominante": "Normal",
+        "pct": "0 %",
+        "dur": 0.0,
+        "sbytes": 46.0,
+        "dbytes": 0.0,
+        "rate": 0.0,
+        "sttl": 0.0
+      },
+      {
+        "cluster": 8,
+        "taille": 5318,
+        "profil": "tcp/none/fin",
+        "dominante": "Exploits",
+        "pct": "81 %",
+        "dur": 1.39465,
+        "sbytes": 37492.0,
+        "dbytes": 886.0,
+        "rate": 49.731396000000004,
+        "sttl": 254.0
+      }
+    ],
+    "linkage": {
+      "ward": {
+        "silhouette": 0.3795937443269747,
+        "ARI vs attack_cat": 0.16111591789767857,
+        "taille du plus gros cluster (%)": 30.89613798275216
+      },
+      "complete": {
+        "silhouette": 0.22965777423044978,
+        "ARI vs attack_cat": 0.3612107690823204,
+        "taille du plus gros cluster (%)": 46.531683539557555
+      },
+      "average": {
+        "silhouette": 0.2877079585372264,
+        "ARI vs attack_cat": 0.11137409008720017,
+        "taille du plus gros cluster (%)": 85.28933883264592
+      },
+      "single": {
+        "silhouette": 0.25000815438745394,
+        "ARI vs attack_cat": -0.011635591192153894,
+        "taille du plus gros cluster (%)": 97.50031246094238
+      }
+    },
+    "dbscan": {
+      "eps": 3.504,
+      "ms": 30,
+      "n_clusters": 5,
+      "noise": 0.010149492525373732
+    },
+    "comparison": {
+      "K-Means": {
+        "nb clusters": 9.0,
+        "silhouette ↑": 0.3974898787381606,
+        "Davies-Bouldin ↓": 0.8485800839574672,
+        "Calinski-Harabasz ↑": 2626.348752961638,
+        "ARI ↑": 0.17855053322681302,
+        "NMI ↑": 0.2844145237888039,
+        "pureté (attack_cat) ↑": 0.608548931383577,
+        "pureté (Normal/Attaque) ↑": 0.824771903512061,
+        "% de points classés": 100.0
+      },
+      "CAH (Ward)": {
+        "nb clusters": 9.0,
+        "silhouette ↑": 0.37952770977304834,
+        "Davies-Bouldin ↓": 0.8785047131192864,
+        "Calinski-Harabasz ↑": 2421.1591533551773,
+        "ARI ↑": 0.16111591789767857,
+        "NMI ↑": 0.2869200634906134,
+        "pureté (attack_cat) ↑": 0.6002999625046869,
+        "pureté (Normal/Attaque) ↑": 0.8185226846644169,
+        "% de points classés": 100.0
+      },
+      "DBSCAN (hors bruit)": {
+        "nb clusters": 5.0,
+        "silhouette ↑": 0.3533203770274168,
+        "Davies-Bouldin ↓": 0.7561831780420423,
+        "Calinski-Harabasz ↑": 1058.085563819134,
+        "ARI ↑": 0.11007286508088138,
+        "NMI ↑": 0.10563211390354742,
+        "pureté (attack_cat) ↑": 0.5263557072430792,
+        "pureté (Normal/Attaque) ↑": 0.5957527493363671,
+        "% de points classés": 98.87514060742407
+      }
+    },
+    "anomaly": {
+      "DBSCAN (bénin)": {
+        "AUC ROC": 0.8954382858472424,
+        "rappel attaques": 0.4758988661856545,
+        "FPR": 0.05819204856740949,
+        "précision": 0.9089751013317893
+      },
+      "K-Means (bénin)": {
+        "AUC ROC": 0.754682498976269,
+        "rappel attaques": 0.29503425695749713,
+        "FPR": 0.07403568520026653,
+        "précision": 0.8295260825093761
+      },
+      "Isolation Forest": {
+        "AUC ROC": 0.730150700842499,
+        "rappel attaques": 0.19062632632025708,
+        "FPR": 0.08084696823869104,
+        "précision": 0.7422096317280453
+      }
+    },
+    "anomaly_by_cat": {
+      "Normal": 0.05819204856740949,
+      "Generic": 0.7132815932054474,
+      "Exploits": 0.40547746000969465,
+      "Fuzzers": 0.1860885275519422,
+      "DoS": 0.33814432989690724,
+      "Reconnaissance": 0.1541471048513302,
+      "Analysis": 0.39826839826839827,
+      "Backdoor": 0.45701357466063347,
+      "Shellcode": 0.007936507936507936,
+      "Worms": 0.7692307692307693
+    }
+  },
+  "recommendation": {
+    "methods": {
+      "Popularité (baseline)": {
+        "Precision@3": 0.4737166920787047,
+        "Recall@3": 0.37946707325927537,
+        "nDCG@3": 0.4517682549858768,
+        "couverture": 0.2777777777777778,
+        "Precision@5": 0.3714659115661076,
+        "Recall@5": 0.48842663181587165,
+        "nDCG@5": 0.47498227745881066
+      },
+      "Tags seuls": {
+        "Precision@3": 0.32701662673346404,
+        "Recall@3": 0.26470086400929355,
+        "nDCG@3": 0.3964382026321019,
+        "couverture": 1.0,
+        "Precision@5": 0.2632106294924853,
+        "Recall@5": 0.36408189936832935,
+        "nDCG@5": 0.41259977645753776
+      },
+      "Profils d'attaques": {
+        "Precision@3": 0.4852973208451318,
+        "Recall@3": 0.38165250853118415,
+        "nDCG@3": 0.5074315775123812,
+        "couverture": 1.0,
+        "Precision@5": 0.4220431278588543,
+        "Recall@5": 0.5513323168518115,
+        "nDCG@5": 0.5523033556380855
+      },
+      "Hybride (profils + tags)": {
+        "Precision@3": 0.47636680461773034,
+        "Recall@3": 0.37443185943512675,
+        "nDCG@3": 0.5067721499629438,
+        "couverture": 1.0,
+        "Precision@5": 0.42317577869745154,
+        "Recall@5": 0.5572642125898497,
+        "nDCG@5": 0.5574318703034775
+      },
+      "Classifieur + tags": {
+        "Precision@3": 0.704893632469324,
+        "Recall@3": 0.5813947578595804,
+        "nDCG@3": 0.7250767688483736,
+        "couverture": 1.0,
+        "Precision@5": 0.5445872358963189,
+        "Recall@5": 0.7288081754156682,
+        "nDCG@5": 0.7436169611426593
+      }
+    },
+    "alpha": 0.8,
+    "temp": 0.1,
+    "best": "Classifieur + tags",
+    "cold_rank_raw": "16.4 / 19",
+    "cold_rank": "7.2 / 19",
+    "cold_top5": "39%",
+    "cold_pct": "0.3%",
+    "per_cat": {
+      "Generic": {
+        "Precision@5": 0.7869333333333334,
+        "Recall@5": 0.9836666666666667,
+        "nDCG@5": 0.9825995262858842,
+        "couverture": 0.8888888888888888
+      },
+      "Exploits": {
+        "Precision@5": 0.7974666666666667,
+        "Recall@5": 0.7974666666666667,
+        "nDCG@5": 0.8473798702383067,
+        "couverture": 1.0
+      },
+      "Fuzzers": {
+        "Precision@5": 0.4866666666666667,
+        "Recall@5": 0.811111111111111,
+        "nDCG@5": 0.8370534015503881,
+        "couverture": 1.0
+      },
+      "DoS": {
+        "Precision@5": 0.31626666666666664,
+        "Recall@5": 0.527111111111111,
+        "nDCG@5": 0.44781381320969094,
+        "couverture": 1.0
+      },
+      "Reconnaissance": {
+        "Precision@5": 0.5456,
+        "Recall@5": 0.9093333333333333,
+        "nDCG@5": 0.8760536854367716,
+        "couverture": 1.0
+      },
+      "Analysis": {
+        "Precision@5": 0.05406203840472674,
+        "Recall@5": 0.09010339734121123,
+        "nDCG@5": 0.26446880740073825,
+        "couverture": 0.8888888888888888
+      },
+      "Backdoor": {
+        "Precision@5": 0.4473413379073756,
+        "Recall@5": 0.3727844482561464,
+        "nDCG@5": 0.4894913183761595,
+        "couverture": 0.8888888888888888
+      },
+      "Shellcode": {
+        "Precision@5": 0.7084656084656085,
+        "Recall@5": 0.8855820105820106,
+        "nDCG@5": 0.9034160277578858,
+        "couverture": 0.7777777777777778
+      },
+      "Worms": {
+        "Precision@5": 0.8136363636363636,
+        "Recall@5": 0.8136363636363636,
+        "nDCG@5": 0.8097821003239194,
+        "couverture": 0.7222222222222222
+      }
+    }
+  },
+  "deployment": {
+    "alert": 0.6275648116516616,
+    "block": 0.9309841717965553,
+    "latency": 0.9248328296956241,
+    "policy": {
+      "AUTORISER": {
+        "Normal": 30709,
+        "Generic": 4,
+        "Exploits": 119,
+        "Fuzzers": 1229,
+        "DoS": 16,
+        "Reconnaissance": 4,
+        "Analysis": 13,
+        "Backdoor": 0,
+        "Shellcode": 6,
+        "Worms": 0
+      },
+      "VÉRIFIER": {
+        "Normal": 5822,
+        "Generic": 257,
+        "Exploits": 1179,
+        "Fuzzers": 3011,
+        "DoS": 359,
+        "Reconnaissance": 180,
+        "Analysis": 51,
+        "Backdoor": 33,
+        "Shellcode": 109,
+        "Worms": 5
+      },
+      "BLOQUER": {
+        "Normal": 469,
+        "Generic": 18610,
+        "Exploits": 9834,
+        "Fuzzers": 1822,
+        "DoS": 3714,
+        "Reconnaissance": 3312,
+        "Analysis": 613,
+        "Backdoor": 550,
+        "Shellcode": 263,
+        "Worms": 39
+      }
+    },
+    "cost": {
+      "Tout bloquer au-dessus du seuil unique": 45365.0,
+      "Tout envoyer en vérification": 39026.0,
+      "Politique à 3 niveaux": 21758.0
+    },
+    "drift": {
+      "dérive forte": 16,
+      "à surveiller": 14,
+      "stable": 9
+    }
+  }
+}
