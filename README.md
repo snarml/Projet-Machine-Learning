@@ -86,6 +86,3 @@ Usage académique, conformément à la licence du dataset.
 | 5. Evaluation | ✅ |
 | 6. Deployment | ✅ |
 
-## Déclaration d'usage de l'IA générative
-Conformément au cahier des charges, l'usage d'outils d'IA générative pour l'aide à la programmation est déclaré.
-Chaque membre de l'équipe doit pouvoir expliquer chaque choix de modélisation en soutenance.
