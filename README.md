@@ -60,14 +60,12 @@ Le notebook 03 prend environ 20 minutes (recherche d'hyperparamètres). Les fich
 versionnés : ils sont recréés par les notebooks 02 à 06.
 
 Lancer le démonstrateur :
+
+> **Prérequis :** avoir exécuté les notebooks 02 à 06, qui génèrent les modèles dans `models/`
+> (les fichiers `.joblib` ne sont pas versionnés sur GitHub).
+
 ```bash
 streamlit run app/app.py
-```
-
-Régénérer le rapport et la présentation (après exécution des notebooks) :
-```bash
-python reports/build_report.py
-python presentation/build_presentation.py
 ```
 
 ## Dataset
